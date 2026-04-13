@@ -73,10 +73,7 @@ public class Product {
         this.status = status;
     }
     public String S_status() {
-        if (status) {
-            return "true";
-        }
-        return "false";
+        return status ? "Đang bán" : "Ngừng bán";
     }
     @Override
     public String toString() {

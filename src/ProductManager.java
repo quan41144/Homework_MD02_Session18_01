@@ -125,7 +125,7 @@ public class ProductManager {
             System.out.println("--- THỐNG KÊ DANH MỤC ---");
             while (rs.next()) {
                 System.out.printf("Danh mục: %-15s | Số lượng: %d\n",
-                        rs.getString("catalog"), rs.getLong("total_cnt"));
+                        rs.getString("catalog_name"), rs.getLong("total_cnt"));
             }
         } catch (SQLException e) {
             System.err.println("Lỗi: " + e.getMessage());
